@@ -1,0 +1,31 @@
+spring:
+  application:
+  name: AccountService
+  datasource:
+    url: jdbc:oracle:thin:@localhost:1522:orcl
+    username: system
+    password: "Kshitu@123"
+    driver-class-name: oracle.jdbc.driver.OracleDriver
+  jpa:
+    hibernate:
+      ddl-auto: none  #this just maps the entity class to the database manually created tables
+
+server:
+  port: 8888
+
+#logging.level.org.springframework.security=DEBUG
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+
+jwt:
+    secret: "yF7u9nX2kLmP0aQ4sT8wR3bV6dJ1eC5gH9zK2mN8qL4pO7vF1aS3uE6wR9tJ2kL5qX8mN7cP4rT1vU6yB0zQ3dF7g"
+    expiration: 86400000
+
+
+
+
+
+
